@@ -1,0 +1,58 @@
+.title_blog{
+    font-size: 50px;
+    border-top:#5C8EE5 3px solid;
+    width: 90%;
+}
+.blog_section{
+    width: 80%;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 5%;
+}
+.cards{
+   height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.blog_card{
+    background-image: url(../assets/Frame43.png);
+    background-repeat: no-repeat;
+    width: 40%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    padding-bottom: 40px;
+    padding-left: 10px;
+}
+.blog_card h5{
+    font-size: 28px;
+}
+.blog_card1{
+    background-image: url(../assets/Frame431.png);
+    background-repeat: no-repeat;
+    width: 40%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    padding-bottom: 40px;
+    padding-left: 10px;
+}
+.blog_card1 h5{
+    font-size: 28px;
+}
+.button
+{
+    display: flex;
+    margin-left: 80%;
+    background-color: blue;
+    color: white;
+}
