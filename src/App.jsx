@@ -13,8 +13,9 @@ import Center from './Center/centeri.jsx'
 import Footer from './Footer/Footer.jsx'
 import Arazol from './Arazol/Arazol.jsx'
 import Section7 from './Section7/Section7.jsx'
-
-
+import  Contractproduct from "./Contractproduct/Contractproduct.jsx"
+import Section2 from './Section2/Section2.jsx'
+import Seo from './Seo/Seo.jsx'
 
 export default function App() {
   const [count, setCount] = useState(0)
@@ -35,6 +36,13 @@ export default function App() {
       <Section7></Section7>
       </main>
       }/>
+      <Route path="contract_product" element={
+          <main>
+            <Section2></Section2>
+            <Seo></Seo>
+            <Section7></Section7>
+          </main>
+        }/>
  </Routes>
  <Footer/>
   </>

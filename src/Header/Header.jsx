@@ -26,7 +26,7 @@ function Header() {
           <Link to={'about'} className='komp'>О компании</Link>
         </li>
         <li>
-          <a className='komp'>Контрактное производство</a>
+          <Link to={'contract_product'} className='komp'>Контрактное производство</Link>
         </li>
         <li>
           <a className='komp'>Собственные торговые марки</a>

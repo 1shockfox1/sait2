@@ -15,22 +15,22 @@ export default function Arazol(){
         </li>
     )
     return(
-        <section className="PartnerSection">
-            <div className='p_main'>
+        <section className="Section">
+            <div className='main'>
                 <div className="title_block_blue">
                             <div className='title_block_blue_div'></div>
                             <h3 >Производим аэрозольную продукцию для разных сфер</h3>
                         </div>
-                <div className='p_ul'>
-                        <ul className='ul_ic'>
+                <div className='pul'>
+                        <ul className='uc'>
                         {pravi}
                          </ul>
-                        <ul className='ul_ic'>{levi}</ul>
+                        <ul className='uc'>{levi}</ul>
                 </div>
                 
                 
             </div>
-            <ul className='pics'>
+            <ul className='ps'>
                 <li><div></div></li>
                <li><div></div></li>
                <li><div></div></li>

@@ -1,9 +1,9 @@
-.center_sec{
+.sec{
     width: 80%;
     height: 95vh;
 
 }
-.center_images{
+.images{
     width: 50%;
     height: 50%;
     display: flex;
@@ -11,20 +11,20 @@
     justify-content: space-between;
     align-items: center;
 }
-.title_center{
+.title{
     height: 10%;
     font-size: 40px;
     border-top:#5C8EE5 3px solid;
     width: 60%;
     text-transform: uppercase;
 }
-.center_text{
+.text{
     height: 20%;
     color: #828A99;
    max-width: 1920px;
    width: 100%;
 }
-.center_text p{
+.text p{
     width: 47%;
 }
 .nav_b{

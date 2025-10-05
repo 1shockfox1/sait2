@@ -7,9 +7,9 @@ export default function Nashe({title, text1,text2, ul, img='../assets/vrach.png'
         </li>
     ));
     return(
-        <section className={style.pr_section}>
+        <section className={style.pron}>
                    
-                    <div className={style.pr_div}>
+                    <div className={style.piv}>
                          <div className="title_block_blue">
                             <div className='title_block_blue_div'></div>
                             <h3 >{title}</h3>
@@ -18,7 +18,7 @@ export default function Nashe({title, text1,text2, ul, img='../assets/vrach.png'
                         <p>
                             {text2}
                         </p>
-                        <ul className={style.factory_ul}>{ul_factory}</ul>
+                        <ul className={style.factorl}>{ul_factory}</ul>
                     </div>
                      <img src={vrach} alt="" />
                 </section>
