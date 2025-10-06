@@ -29,13 +29,13 @@ function Header() {
           <Link to={'contract_product'} className='komp'>Контрактное производство</Link>
         </li>
         <li>
-          <a className='komp'>Собственные торговые марки</a>
+          <Link to = {'marki'} className='komp'>Собственные торговые марки</Link>
         </li>
         <li>
           <a className='komp'>Новости</a>
         </li>
         <li>
-          <a className='komp'>Контакты</a>
+          <Link to = {'contact'} className='komp'>Контакты</Link>
         </li>
        </ul>
        <div className='ph'>

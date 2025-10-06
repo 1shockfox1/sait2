@@ -1,6 +1,7 @@
 import './Section6.css'
 import levo from '../assets/Group 44.png'
 import pravo from '../assets/Group 43.png'
+import { Link } from 'react-router-dom'
 
 export default function Section6(){
     return(
@@ -23,7 +24,7 @@ export default function Section6(){
             <div>
                 <div>
                     <div></div>    
-                    <a href="">Весь блог</a>
+                    <Link to = {'blog'} href="">Весь блог</Link>
                 </div>
                 <div>
                     <img src={levo} alt="" />

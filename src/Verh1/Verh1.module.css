@@ -1,0 +1,9 @@
+.avto
+{
+    display: flex;
+    align-items: center;
+    width: 1920px;
+    justify-content: space-around;
+    margin-bottom: 5%;
+    background-color: #F0F2F5;
+}

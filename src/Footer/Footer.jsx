@@ -1,5 +1,6 @@
 import './Footer.css'
 import Logo from '../assets/logi.png'
+import { Link } from 'react-router-dom'
 
 export default function Footer(){
     return(
@@ -16,7 +17,7 @@ export default function Footer(){
                         <a href="#">Контрактное производство</a>
                     </li>
                     <li>
-                        <a href="#">Автомобильная химия</a>
+                        <Link to = 'avto' href="#">Автомобильная химия</Link>
                     </li>
                     <li>
                         <a href="#">Бытовая химия</a>
@@ -61,7 +62,7 @@ export default function Footer(){
             </div>
             <ul className="sl">
                 <p>© 2022 «Aliance Production». Все права защищены.</p>
-                <p>Политики конфиденциальности</p>
+                <Link to = {'konetc'}>Политики конфиденциальности</Link>
                 <p>Сделано в</p>
             </ul>
         </footer>

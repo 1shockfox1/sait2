@@ -1,0 +1,46 @@
+.glavnoe
+{
+    margin: 20px;
+    line-height: 1.6;
+}
+.bol
+{
+    color: #333;
+     margin-bottom: 15px;
+}
+.ip
+{
+  color: #666;
+   margin-bottom: 20px;
+}
+.divan
+{
+display: flex;
+gap: 40px;
+justify-content: space-between;
+}
+.uli
+{
+list-style: none;
+padding-left: 0;
+margin: 0;
+flex: 1;
+}
+.liy
+{
+position: relative;
+padding-left: 15px;
+margin-bottom: 8px;
+color: #333;
+}
+.liy::before
+{
+content: "";
+position: absolute;
+left: 0;
+top: 50%;
+transform: translateY(-50%);
+width: 8px;
+height: 2px;
+background-color: #007bff;
+}

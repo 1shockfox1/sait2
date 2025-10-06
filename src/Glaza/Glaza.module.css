@@ -1,0 +1,36 @@
+.pron{
+    width: 80%;
+    height: 70vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5vh;
+    margin-bottom: 10vh;
+}
+.titleon{
+    font-size: 60px;
+    border-top:#5C8EE5 3px solid;
+    width: 100%;
+    text-transform: uppercase;
+}
+.piv{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.pection p{
+    color: #828A99;
+}
+.factorl{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.factorl li{
+    width: 50%;
+    height: 25%;
+}
