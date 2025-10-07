@@ -23,7 +23,7 @@ export default function Section3() {
                 <img src={photo2} alt='Автохимия AG-Tech' className='logo' />
               </div>
               <div className='text-part'>
-                <Link to={'agi'}>Автохимия AG-Tech</Link>
+                <Link to={'/agi'}>Автохимия AG-Tech</Link>
                 <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
               </div>
             </div>

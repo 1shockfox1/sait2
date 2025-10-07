@@ -10,6 +10,7 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    margin-left: 10%;
 }
 .p_pic{
     width: 720px;

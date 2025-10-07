@@ -9,7 +9,10 @@ export default function Section7(){
             <div>
                 <h4>Хотите сотрудничать?</h4>
                 <p>Оставьте заявку, наш менеджер свяжется с Вами в ближайшее время ответит на все интересующие вопросы и поможем даже в самых сложных случаях!</p>
-                  <img   src={photo2} alt="" />
+                 <div className='gg'>
+                  <input className='name' placeholder='Имя' type='text'  />
+                  <input className='iphone' placeholder='+()___-__-__' type='text'  />
+                  </div>
                   <button className='knopka'> Отправить заявку </button>
             </div>
         </section>

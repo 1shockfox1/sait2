@@ -32,7 +32,7 @@ function Header() {
           <Link to = {'marki'} className='komp'>Собственные торговые марки</Link>
         </li>
         <li>
-          <a className='komp'>Новости</a>
+          <Link to={'blog'} className='komp'>Новости</Link>
         </li>
         <li>
           <Link to = {'contact'} className='komp'>Контакты</Link>

@@ -21,9 +21,8 @@ export default function Section6(){
                     <p>Сложно сказать, почему элементы политического процесса функционально разнесены на независимые элементы. Безусловно, высокотехнологичная...</p>
                 </div>
             </div>
-            <div>
-                <div>
-                    <div></div>    
+            <div className='ggi'>
+                <div >
                     <Link to = {'blog'} href="">Весь блог</Link>
                 </div>
                 <div>
